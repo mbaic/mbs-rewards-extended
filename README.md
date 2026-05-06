@@ -102,11 +102,9 @@ flowchart LR
 
 ## Repository structure
 
-- [`App/`](./App/README.md) - main Business Central extension
-- [`App.Test/`](./App.Test/README.md) - automated AL tests and mock activation handler
-- [`App.Dataset/`](./App.Dataset/README.md) - Contoso demo data integration
-- `.AL-Go/` - pipeline and repository automation assets
-- `SECURITY.md` / `SUPPORT.md` - operational guidance for consumers of the repo
+- [`App/`](./App/README.md) — main Business Central extension
+- [`App.Test/`](./App.Test/README.md) — automated AL tests and mock activation handler
+- [`App.Dataset/`](./App.Dataset/README.md) — Contoso demo data integration
 
 ## Notes
 
@@ -114,6 +112,13 @@ flowchart LR
 - Runtime: 17
 - Cloud target
 - Publisher shown in the apps: `MBS`
+
+## Acknowledgements
+
+This repository is inspired by the official Microsoft Business Central developer documentation example:
+[Developing a customised item tracking code extension](https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example)
+
+The Microsoft guide provided the foundational scenario — activation flow, reward tiers, and the event/mock injection pattern. This repository extends that foundation with a test app, a Contoso demo dataset module, a three-app structure, and documentation intended as portfolio evidence.
 
 ## License
 
