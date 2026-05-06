@@ -1,0 +1,50 @@
+{
+    "id": "37254b34-ce7f-448d-992f-9be063e97b7c",
+    "name": "Customer Rewards Dataset",
+    "publisher": "MBS",
+    "version": "28.0.0.0",
+    "brief": "Demo dataset for MBS Customer Rewards Extended",
+    "description": "Contoso Demo Data Module integration that seeds activation, reward levels, demo customers, and sample sales orders for the MBS Customer Rewards Extended extension.",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "211c413f-acb6-41d6-bd55-1f48a0df4c00",
+            "name": "Customer Rewards Extended",
+            "publisher": "MBS",
+            "version": "28.0.0.0"
+        },
+        {
+            "id": "5a0b41e9-7a42-4123-d521-2265186cfb31",
+            "name": "Contoso Coffee Demo Dataset",
+            "publisher": "Microsoft",
+            "version": "28.0.0.0"
+        }
+    ],
+    "screenshots": [],
+    "platform": "28.0.0.0",
+    "application": "28.0.0.0",
+    "runtime": "17.0",
+    "target": "Cloud",
+    "idRanges": [
+        {
+            "from": 50040,
+            "to": 50099
+        }
+    ],
+    "suppressWarnings": [
+        "AL0749"
+    ],
+    "features": [
+        "NoImplicitWith",
+        "NoPromotedActionProperties"
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": false,
+        "includeSourceInSymbolFile": false
+    }
+}

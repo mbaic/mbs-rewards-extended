@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "al",
+            "request": "launch",
+            "name": "bcdemos - synchronize",
+            "server": "http://bcdemos",
+            "serverInstance": "BC",
+            "authentication": "UserPassword",
+            "schemaUpdateMode": "Synchronize",
+            "startupCompany": "CRONUS International Ltd.",
+            "launchBrowser": true,
+            "startupObjectType": "Page",
+            "startupObjectId": 130451,
+            "breakOnError": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "usePublicURLFromServer": true
+        }
+    ]
+}

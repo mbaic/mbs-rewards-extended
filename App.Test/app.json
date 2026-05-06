@@ -1,0 +1,80 @@
+{
+  "id": "46f2ba80-40f7-4d1d-a212-318d303dff83",
+  "name": "Customer Rewards Extended Test",
+  "publisher": "MBS",
+  "version": "28.0.0.0",
+  "brief": "MBS Customer Rewards Extended Test",
+  "description": "Automated test project for the MBS Customer Rewards Extended Per-Tenant Extension. Contains unit and integration tests for reward tier assignment, activation, mock HTTP responses, wizard page interaction, and customer page extensions.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "https://docs.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-extension-advanced-example-test",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "211c413f-acb6-41d6-bd55-1f48a0df4c00",
+      "publisher": "MBS",
+      "name": "Customer Rewards Extended",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",
+      "publisher": "Microsoft",
+      "name": "Library Assert",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "e7320ebb-08b3-4406-b1ec-b4927d3e280b",
+      "publisher": "Microsoft",
+      "name": "Any",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "9856ae4f-d1a7-46ef-89bb-6ef056398228",
+      "publisher": "Microsoft",
+      "name": "System Application Test Library",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "5d86850b-0d76-4eca-bd7b-951ad998e997",
+      "publisher": "Microsoft",
+      "name": "Tests-TestLibraries",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "23de40a6-dfe8-4f80-80db-d70f83ce8caf",
+      "publisher": "Microsoft",
+      "name": "Test Runner",
+      "version": "28.0.0.0"
+    },
+    {
+      "id": "5095f467-0a01-4b99-99d1-9ff1237d286f",
+      "publisher": "Microsoft",
+      "name": "Library Variable Storage",
+      "version": "28.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "28.0.0.0",
+  "application": "28.0.0.0",
+  "runtime": "17.0",
+  "target": "Cloud",
+  "idRanges": [
+    {
+      "from": 99900,
+      "to": 99999
+    }
+  ],
+  "suppressWarnings": [
+    "AL0749"
+  ],
+  "features": [
+    "NoImplicitWith",
+    "NoPromotedActionProperties"
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  }
+}

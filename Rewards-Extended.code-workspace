@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "path": "App"
+    },
+    {
+      "path": "App.Test"
+    },
+    {
+      "path": "App.Dataset"
+    }
+  ],
+  "settings": {}
+}

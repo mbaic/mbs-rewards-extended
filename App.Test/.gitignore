@@ -1,0 +1,19 @@
+# User specific files
+.vscode/launch.json
+.vscode/rad.json
+.vscode/settings.json
+permissionsAnalyzer.json
+.snapshots/*
+
+# AL Object Designer Extension
+.alcache/*
+.vscode/.alcache/*
+.altemplates/*
+.vscode/.altemplates/*
+
+# Binary app files
+/*.app
+.alpackages/*.app
+
+# AL Test Runner
+.altestrunner/*
